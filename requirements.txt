@@ -1,0 +1,22 @@
+# PyTorch Learning Project Dependencies
+# PyTorch 2.9.1 already installed via pyenv ai-engineering
+# Run: pip install -r requirements.txt
+
+torch>=2.9.0
+torchvision>=0.20.0
+torchaudio>=2.5.0
+
+# Data & math
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Notebook environment
+jupyterlab>=4.0.0
+ipywidgets>=8.0.0
+
+# Model utilities
+tqdm>=4.66.0            # progress bars
+tensorboard>=2.16.0     # training visualization
